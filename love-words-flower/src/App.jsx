@@ -5,6 +5,9 @@ import { loadFonts } from './utils/fonts'
 import { buildAtlas } from './utils/textAtlas'
 import { buildFlower } from './utils/petalCoordinates'
 import Experience from './components/Experience'
+import { Suspense } from 'react'
+import { Canvas } from '@react-three/fiber'
+import TypographicPortrait from './components/TypographicPortrait'
 
 // No titles, captions, counts or controls on screen: the sentences are the only text.
 // (Press R to replay the growth.)
